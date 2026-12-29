@@ -68,4 +68,25 @@ cd Swiggy-Campus
 - Simplify the ordering process for students.
 - Explore digital solutions for campus food services.
 
-## 🔮
+## 🔮 Future Enhancements
+
+- Secure user authentication
+- Online payment integration
+- Real-time order tracking
+- Order history
+- Restaurant management dashboard
+- Student feedback and ratings
+
+## 👨‍💻 Developer
+
+**Praveen**
+
+GitHub: https://github.com/praveen-3208
+
+## 📄 License
+
+Refer to the original project's license and obtain permission before redistributing or modifying its code. Preserve required attribution.
+
+---
+
+**Disclaimer:** This is an independent educational project and is not an official Swiggy product or affiliated with Swiggy Limited.
